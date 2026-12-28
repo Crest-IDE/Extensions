@@ -17,6 +17,9 @@ syntax token palette.
 - Theme file: `themes/crest-official-dark/themes/crest-dark.json`
   (VS Code-compatible `colors` + `tokenColors`, as consumed by Crest's
   `ThemeContributionApplier`)
+- Package also ships `README.md` (shown in the extension details
+  workspace) and `icon.png` (the Crest app icon, declared as the
+  manifest `icon`)
 
 ## Building a `.cpm`
 
@@ -27,9 +30,9 @@ python3 scripts/build-cpm.py
 Produces a deterministic (reproducible) ZIP at
 `dist/<id>-<version>.cpm`. Latest build:
 
-- `crest.official-dark-1.0.0.cpm`
-- SHA-256: `df95d6fe580555c31a05f05abee8fc82201b5617ce9d0adf683e4607dd62899c`
-- Size: 1753 bytes
+- `crest.official-dark-1.1.0.cpm`
+- SHA-256: `b98dd67ddb41095529ae8c734004c11142cd63b4dba06e4e6a0aa3e7ceae09df`
+- Size: 17271 bytes
 
 CI (`.github/workflows/validate.yml`) rebuilds and uploads the package as a
 workflow artifact on every push/PR. Releases are published manually from
@@ -60,16 +63,16 @@ add `registry/crest.official-dark.json` there with:
   "yanked": false,
   "versions": [
     {
-      "version": "1.0.0",
-      "publishedAt": "2026-12-27T00:00:00Z",
-      "downloadUrl": "https://github.com/Crest-IDE/Extensions/releases/download/v1.0.0/crest.official-dark-1.0.0.cpm",
-      "sha256": "df95d6fe580555c31a05f05abee8fc82201b5617ce9d0adf683e4607dd62899c",
-      "sizeBytes": 1753,
+      "version": "1.1.0",
+      "publishedAt": "2026-12-28T08:34:59Z",
+      "downloadUrl": "https://github.com/Crest-IDE/Extensions/releases/download/v1.1.0/crest.official-dark-1.1.0.cpm",
+      "sha256": "b98dd67ddb41095529ae8c734004c11142cd63b4dba06e4e6a0aa3e7ceae09df",
+      "sizeBytes": 17271,
       "manifestSchemaVersion": 1,
       "capabilities": [],
       "minCrestVersion": "0.2.3",
       "maxCrestVersion": null,
-      "changelogUrl": "https://github.com/Crest-IDE/Extensions/releases/tag/v1.0.0",
+      "changelogUrl": "https://github.com/Crest-IDE/Extensions/releases/tag/v1.1.0",
       "yanked": false
     }
   ]
@@ -78,8 +81,8 @@ add `registry/crest.official-dark.json` there with:
 
 Notes for maintainers:
 
-- Publish the GitHub Release **first** (tag `v1.0.0`, asset
-  `crest.official-dark-1.0.0.cpm` built by `scripts/build-cpm.py` — the
+- Publish the GitHub Release **first** (tag `v1.1.0`, asset
+  `crest.official-dark-1.1.0.cpm` built by `scripts/build-cpm.py` — the
   SHA-256 above is reproducible from this source tree), then open the
   registry PR.
 - The `crest.*` namespace is reserved for official extensions: registry CI

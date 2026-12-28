@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "id": "crest.official-dark",
   "name": "Crest Official Dark",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "crest-ide",
   "description": "The official dark theme for Crest IDE, following the editor's built-in Dark palette.",
+  "icon": "icon.png",
   "activationEvents": [],
   "capabilities": [],
   "contributes": {
